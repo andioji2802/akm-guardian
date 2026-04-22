@@ -11,8 +11,8 @@ from io import BytesIO
 app = Flask(__name__)
 
 # ================= CONFIG =================
-BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8235938094:AAHfJMu8JwkT9FC_13-WLiU69vNWK8_P6lk")
-CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "7031788409")
+BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
+CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
 
 MODEL_FILE = "model.pkl"
 BUFFER_FILE = "training_buffer.npy"
